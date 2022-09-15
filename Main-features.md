@@ -2,6 +2,8 @@
 
 Docs WIP
 
+<br />
+
 ## AdvancedClient Class
 
 This is the client class you will use.
@@ -23,6 +25,8 @@ Collections of the commands.
 ### `.configs.*`
 
 All configurations files.
+
+<br />
 
 ## Setup tests / Temporary code
 
