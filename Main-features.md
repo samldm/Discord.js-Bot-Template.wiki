@@ -33,6 +33,7 @@ In the folder `./tests` (editable in the managerConfig file) you can create file
 ```js
 module.exports = {
   test: (client) => {
+    // code
   },
 }
 ```
