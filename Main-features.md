@@ -44,7 +44,8 @@ Export an object containing a "test" function. You can get the client with it an
 ```js
 module.exports = {
   name: "name",
-}```
+}
+```
 
 You can set a name by adding the "name" property to the object.
 
